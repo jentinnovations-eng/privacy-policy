@@ -2,6 +2,10 @@
 
 Newest first. Record every change to policy wording, with the effective date shown on the page.
 
+## 2026-12-08
+- Added privacy policies for Iron Spirit (`ironspirit.html`) and MotorScribe (`motorscribe.html`), effective December 8, 2026, matching their App Store labels ("Data Not Collected"). Both previously used the general policy in `index.html`.
+- `apps.html`: MotorScribe now links to its own policy; added Iron Spirit.
+
 ## 2026-10-13 (later)
 - Added privacy policies for Solar Sandbox (`solarsandbox.html`) and StickerCraft (`stickercraft.html`), effective October 13, 2026, and listed both in `apps.html`.
 - All per-app privacy pages: footer "Support" link now points to `support.html` instead of `mailto:`. No policy wording changed.
