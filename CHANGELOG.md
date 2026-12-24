@@ -2,6 +2,9 @@
 
 Newest first. Record every change to policy wording, with the effective date shown on the page.
 
+## 2026-12-24
+- Added a privacy policy for Bring it on Zombies! (`bring-it-on-zombies.html`), effective December 24, 2026, and a support page for the game (`bring-it-on-zombies-support.html`). Listed both in `apps.html`.
+
 ## 2026-12-08
 - Added privacy policies for Iron Spirit (`ironspirit.html`) and MotorScribe (`motorscribe.html`), effective December 8, 2026, matching their App Store labels ("Data Not Collected"). Both previously used the general policy in `index.html`.
 - `apps.html`: MotorScribe now links to its own policy; added Iron Spirit.
