@@ -2,6 +2,10 @@
 
 Newest first. Record every change to policy wording, with the effective date shown on the page.
 
+## 2026-12-25
+- `forge.html`: updated for Forge 1.1, effective December 25, 2026: the optional Forge Pro purchase through the App Store, OBJ and 3MF files, and iPhone backups.
+- Added a support page for Forge (`forge-support.html`) and listed it in `apps.html`. The shared `support.html` is unchanged.
+
 ## 2026-12-24
 - Updated the Bring it on Zombies! privacy policy and support page for the free game with optional one-time purchases.
 - Added a privacy policy for Bring it on Zombies! (`bring-it-on-zombies.html`), effective December 24, 2026, and a support page for the game (`bring-it-on-zombies-support.html`). Listed both in `apps.html`.

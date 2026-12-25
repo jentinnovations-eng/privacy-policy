@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forge Slicer — Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; padding:2.5rem 1.25rem 4rem; max-width:44rem; margin-inline:auto;
+         font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+         color:#1c1e21; background:#fff; }
+  @media (prefers-color-scheme: dark) {
+    body { color:#e8eaed; background:#1b1f24; } a { color:#7cb7ff; }
+    .rule { border-color:#333a42; } .note { background:#22272e; border-color:#333a42; }
+  }
+  h1 { font-size:2rem; margin:0 0 .25rem; letter-spacing:-.02em; }
+  .sub { color:#6b7280; margin:0 0 2rem; }
+  h2 { font-size:1.15rem; margin:2.25rem 0 .6rem; }
+  h3 { font-size:1rem; margin:1.5rem 0 .35rem; }
+  p,li { margin:0 0 .8rem; } ul { padding-left:1.25rem; }
+  a { color:#0b62d0; }
+  .rule { border:0; border-top:1px solid #e3e6ea; margin:2.5rem 0 1.5rem; }
+  .note { background:#f5f7f9; border:1px solid #e3e6ea; border-radius:10px; padding:1rem 1.15rem; margin:1.5rem 0; }
+  footer { color:#6b7280; font-size:.9rem; }
+</style>
+</head>
+<body>
+
+<h1>Forge Slicer — Support</h1>
+<p class="sub">A 3D printing slicer that runs entirely on your iPhone</p>
+
+<div class="note">
+  <strong>Need help?</strong> Email <a href="mailto:jentinnovations@gmail.com">jentinnovations@gmail.com</a>.
+  It is a one-person studio, so replies come from a human, usually within a couple of days.
+</div>
+
+<h2>Getting started</h2>
+<p>
+  Open Forge and tap any model in the <strong>Samples</strong> section on the home screen — the
+  20&nbsp;mm calibration cube is a good first print. Tap the model, then <strong>Slice</strong>,
+  pick a preset, and tap <strong>Slice</strong> again. You can preview the toolpaths or export
+  the G-code from there.
+</p>
+
+<h2>Common questions</h2>
+
+<h3>How do I get my own models in?</h3>
+<p>
+  Download an STL, OBJ or 3MF file in Safari or Files, then use <strong>Open With → Forge</strong>, or tap
+  <strong>Import STL</strong> on the home screen. Forge appears anywhere iOS offers to open
+  one of these files.
+</p>
+
+<h3>I downloaded a file and Forge says it is a ZIP.</h3>
+<p>
+  Thingiverse, Printables and MakerWorld usually hand you a ZIP containing the model, photos
+  and a license — not a bare STL. Open it in the Files app and tap it once to unpack it, then
+  import the model file from inside.
+</p>
+
+<h3>How do I get the G-code to my printer?</h3>
+<p>
+  Tap <strong>Export G-code</strong> and use the share sheet: AirDrop straight to your Mac,
+  email it to yourself, or save it to Files and copy it to a USB drive or SD card.
+</p>
+
+<h3>The first layer prints in the wrong corner.</h3>
+<p>
+  Turn on <strong>Origin at bed center</strong> in Settings → Printer. Delta printers and some
+  cartesians expect coordinates measured from the middle of the bed rather than the corner.
+</p>
+
+<h3>My model is too large to import.</h3>
+<p>
+  Forge caps triangle count based on how much memory your device has, so a very dense mesh is
+  refused rather than risking a crash mid-slice. Decimate the mesh in your modelling tool — most
+  models look identical at a tenth of the triangles.
+</p>
+
+<h3>Does Forge work offline?</h3>
+<p>
+  Yes. Slicing, previewing and exporting never use the internet. Only buying or restoring Forge Pro
+  talks to the App Store, and the Find Models links open in your browser.
+</p>
+
+<h3>Which printers does it support?</h3>
+<p>
+  Any FDM printer that accepts standard Marlin-style G-code. Pick yours from the list in
+  Settings → Choose or add your printer, or tap Add my own printer there and type in its details (Forge 1.1 and later).
+</p>
+
+<h2>Reporting a problem</h2>
+<p>
+  Email <a href="mailto:jentinnovations@gmail.com">jentinnovations@gmail.com</a> and include:
+</p>
+<ul>
+  <li>What you were doing when it went wrong</li>
+  <li>Your iPhone model and iOS version</li>
+  <li>The Forge version (Settings → About Forge)</li>
+  <li>The STL file, if you can share it</li>
+</ul>
+
+<h2>Privacy</h2>
+<p>
+  Forge collects nothing. Full details in the
+  <a href="forge.html">privacy policy</a>.
+</p>
+
+<hr class="rule">
+<footer>Jent Innovations · Forge Slicer for iPhone</footer>
+
+</body>
+</html>
