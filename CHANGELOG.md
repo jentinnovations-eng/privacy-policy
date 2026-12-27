@@ -2,6 +2,13 @@
 
 Newest first. Record every change to policy wording, with the effective date shown on the page.
 
+## 2026-12-27
+- `terms.html` (MotorScribe), effective December 27, 2026, to match `motorscribe.html`:
+  - Vehicle records stay on the device; removed the statement that the user provides personal data to the Service Provider.
+  - Added that MotorScribe has no accounts, and that the user-content rules apply only if the app offers posting, sharing or uploading.
+  - Replaced the Google Play Services entry with the Apple App Store and Thunkable.
+  - "Privacy Policy" now links to `motorscribe.html`.
+
 ## 2026-12-25
 - `forge.html`: updated for Forge 1.1, effective December 25, 2026: the optional Forge Pro purchase through the App Store, OBJ and 3MF files, and iPhone backups.
 - Added a support page for Forge (`forge-support.html`) and listed it in `apps.html`. The shared `support.html` is unchanged.
