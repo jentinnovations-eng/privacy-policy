@@ -2,6 +2,9 @@
 
 Newest first. Record every change to policy wording, with the effective date shown on the page.
 
+## 2026-12-30
+- `index.html`: Thunkable now described as used only by the original 1.0 versions of Lunio and MotorScribe; added that some apps can sync through the user's own iCloud. Last updated December 30, 2026.
+
 ## 2026-12-25
 - `forge.html`: updated for Forge 1.1, effective December 25, 2026: the optional Forge Pro purchase through the App Store, OBJ and 3MF files, and iPhone backups.
 - Added a support page for Forge (`forge-support.html`) and listed it in `apps.html`. The shared `support.html` is unchanged.
@@ -9,6 +12,9 @@ Newest first. Record every change to policy wording, with the effective date sho
 ## 2026-12-24
 - Updated the Bring it on Zombies! privacy policy and support page for the free game with optional one-time purchases.
 - Added a privacy policy for Bring it on Zombies! (`bring-it-on-zombies.html`), effective December 24, 2026, and a support page for the game (`bring-it-on-zombies-support.html`). Listed both in `apps.html`.
+
+## 2026-12-23
+- `motorscribe.html`: updated for MotorScribe 1.1 native SwiftUI rebuild across iPhone, iPad, and Mac. Removed Thunkable third-party service clause (zero third-party SDKs), documented optional private Apple iCloud sync and Photo Library permission for vehicle/receipt photos, effective December 23, 2026.
 
 ## 2026-12-08
 - Added privacy policies for Iron Spirit (`ironspirit.html`) and MotorScribe (`motorscribe.html`), effective December 8, 2026, matching their App Store labels ("Data Not Collected"). Both previously used the general policy in `index.html`.
